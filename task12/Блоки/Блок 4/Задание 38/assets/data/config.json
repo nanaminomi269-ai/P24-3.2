@@ -1,0 +1,14 @@
+{
+  "appName": "Resource Practice",
+  "theme": {
+    "primary": "#536DFE"
+  },
+  "items": [
+    {
+      "name": "Москва"
+    },
+    {
+      "name": "Санкт-Петербург"
+    }
+  ]
+}
